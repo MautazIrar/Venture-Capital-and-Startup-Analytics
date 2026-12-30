@@ -1,5 +1,7 @@
 # Venture Capital & Startup Analytics | SQL
 
+**Primary analytics tool:** SQL (SQLite; AI-assisted practice project using synthetic data)
+
 A portfolio SQL case study based on a seven-table relational database schema from the TripleTen Business Intelligence Analytics coursework. The business objective is to demonstrate how an analyst can compare fundraising trends, sector participation, fund portfolios, startup status and acquisitions using relational data.
 
 **Data disclosure:** All database records and results in this repository are synthetic, reproducible examples. The supplied source was an entity-relationship diagram, not the original data or SQL submission. The SQL and sample dataset were developed as a new portfolio practice project with AI assistance. Nothing in the demo represents an actual venture investment, company or market trend.
