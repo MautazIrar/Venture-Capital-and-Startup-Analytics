@@ -1,0 +1,5 @@
+stage,rounds,disclosed_rounds,disclosed_funding_usd,avg_disclosed_round_usd,min_disclosed_usd,max_disclosed_usd
+seed,110,103,135000000,1310679.61,200000,2500000
+series_a,73,68,428000000,6294117.65,1000000,12000000
+series_b,38,37,552000000,14918918.92,2000000,25000000
+series_c,16,16,452000000,28250000.0,4000000,48000000

@@ -1,0 +1,11 @@
+check,violations,status
+01_investment_company_mismatch,0,PASS
+02_duplicate_fund_round,0,PASS
+03_round_participants,0,PASS
+04_round_flags,0,PASS
+05_company_funding_total,0,PASS
+06_fund_totals,0,PASS
+07_funding_before_founding,0,PASS
+08_acquisition_status,0,PASS
+09_funding_after_exit,0,PASS
+foreign_key_check,0,PASS

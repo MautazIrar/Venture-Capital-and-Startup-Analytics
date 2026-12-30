@@ -1,0 +1,11 @@
+name,category_code,country_code,status,rounds,disclosed_rounds,disclosed_funding_usd,funding_rank
+Demo Venture 061,software,USA,operating,4,4,73500000,1
+Demo Venture 087,fintech,DEU,closed,4,4,72100000,2
+Demo Venture 024,software,USA,operating,4,4,66000000,3
+Demo Venture 004,fintech,DEU,operating,4,4,63400000,4
+Demo Venture 029,healthtech,DEU,acquired,4,3,57200000,5
+Demo Venture 110,commerce,DEU,operating,4,4,54300000,6
+Demo Venture 085,education,USA,operating,4,4,53000000,7
+Demo Venture 084,healthtech,DEU,acquired,4,4,51900000,8
+Demo Venture 097,software,USA,operating,4,4,50400000,9
+Demo Venture 037,education,SGP,operating,4,4,47000000,10
