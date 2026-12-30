@@ -1,0 +1,3 @@
+# SQL is the core analysis; Python is supplemental demo generation, validation and reporting.
+*.py -linguist-detectable
+*.sql linguist-detectable linguist-language=SQL
